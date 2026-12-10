@@ -1,0 +1,7 @@
+{
+  "paths": [
+    "%LOCALAPPDATA%\\Programs\\LiteZip\\LiteZip.exe",
+    "%PROGRAMFILES%\\LiteZip\\LiteZip.exe",
+    "%PROGRAMFILES(X86)%\\LiteZip\\LiteZip.exe"
+  ]
+}
